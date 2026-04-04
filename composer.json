@@ -10,9 +10,8 @@
             "name": "Vaapova Elizaveta"
         }
     ],
-    "require": {},
     "require-dev": {
-        "squizlabs/php_codesniffer": "*",
-        "phpstan/phpstan": "*"
+        "squizlabs/php_codesniffer": "^4.0",
+        "phpstan/phpstan": "^2.1"
     }
 }
